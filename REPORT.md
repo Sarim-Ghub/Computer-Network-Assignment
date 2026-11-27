@@ -2,7 +2,13 @@
 
 **Course:** Computer Networks · **Topic:** Network programming in C++ (TCP, Winsock/POSIX)
 
-> Group members: _add names and roll numbers here_
+**Group members:**
+
+| Name | Roll number |
+|------|-------------|
+| Sarim Chaudhry | 251201038 |
+| Imtiaz Hussain | 251201020 |
+| Saad Ali | 251201044 |
 
 ---
 
