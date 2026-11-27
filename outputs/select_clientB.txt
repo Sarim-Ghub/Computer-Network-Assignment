@@ -1,0 +1,2 @@
+Connected. Type text. Press Ctrl+D (Linux) or Ctrl+Z then Enter (Windows) to stop.
+Echo: from client B

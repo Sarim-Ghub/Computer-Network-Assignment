@@ -1,0 +1,5 @@
+select() echo server on port 5002
+Client added. Total: 1
+Client removed. Total: 0
+Client added. Total: 1
+Client removed. Total: 0

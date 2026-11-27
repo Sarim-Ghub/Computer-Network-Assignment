@@ -1,0 +1,2 @@
+Web server: http://localhost:8086/ (files from the folder "www")
+127.0.0.1:37741 GET / -> 200

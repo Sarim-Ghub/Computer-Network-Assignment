@@ -1,0 +1,11 @@
+Opening 8 slow connections to 127.0.0.1:8081 ...
+  held connection 1
+  held connection 2
+  held connection 3
+  held connection 4
+  held connection 5
+  held connection 6
+  held connection 7
+  held connection 8
+Holding 8 connections. Now try http://127.0.0.1:8081/ in a browser - it will hang or be refused.
+Press Enter to release and exit.

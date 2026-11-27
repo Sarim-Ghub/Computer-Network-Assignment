@@ -1,0 +1,6 @@
+Web server: http://localhost:8080/ (files from the folder "www")
+127.0.0.1:40551 GET / -> 200
+127.0.0.1:40553 HEAD /about.html -> 200
+127.0.0.1:40555 GET /missing.html -> 404
+127.0.0.1:40557 POST / -> 405
+127.0.0.1:40559 GET /../web_server.cpp -> 400

@@ -107,6 +107,16 @@ crash_webserver 127.0.0.1 8080 50      # or: python crash_webserver.py 127.0.0.1
 # now open http://localhost:8080/ in a browser -> it hangs / is refused
 ```
 
+**Measured impact** (captured in `outputs/bonus_timing.txt`, 4 held connections):
+
+| Situation | HTTP code | Response time |
+|-----------|-----------|---------------|
+| Normal (no attack) | 200 | **0.003 s** |
+| While under attack | 200 | **17.85 s** |
+
+A real request that normally takes 3 ms is delayed ~18 seconds — a successful denial
+of service against the single-threaded server.
+
 **Mitigation** (already in this repo): the threaded server (Section 10.1.4) and the
 `select()` server handle each slow client independently, so one stuck connection no
 longer blocks the others.

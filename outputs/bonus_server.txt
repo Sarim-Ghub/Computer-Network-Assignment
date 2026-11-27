@@ -1,0 +1,9 @@
+Web server: http://localhost:8081/ (files from the folder "www")
+127.0.0.1:40715 (no valid request) -> 400
+127.0.0.1:40716 (no valid request) -> 400
+127.0.0.1:40717 (no valid request) -> 400
+127.0.0.1:40718 (no valid request) -> 400
+127.0.0.1:40719 (no valid request) -> 400
+127.0.0.1:40721 (no valid request) -> 400
+127.0.0.1:40722 (no valid request) -> 400
+127.0.0.1:40723 (no valid request) -> 400

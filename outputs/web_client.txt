@@ -1,0 +1,50 @@
+### curl -i http://localhost:8080/
+HTTP/1.0 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 315
+Connection: close
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>My C++ web server</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hello from my C++ web server</h1>
+  <p>This page comes from the folder <code>www</code>.</p>
+  <p><a href="about.html">About this server</a></p>
+</body>
+</html>
+
+### curl -I http://localhost:8080/about.html
+HTTP/1.0 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 274
+Connection: close
+
+
+### curl -i http://localhost:8080/missing.html
+HTTP/1.0 404 Not Found
+Content-Type: text/html
+Content-Length: 49
+Connection: close
+
+<html><body><h1>404 Not Found</h1></body></html>
+
+### curl -i -X POST http://localhost:8080/
+HTTP/1.0 405 Method Not Allowed
+Content-Type: text/html
+Content-Length: 58
+Connection: close
+
+<html><body><h1>405 Method Not Allowed</h1></body></html>
+
+### path traversal (must be 400):
+HTTP/1.0 400 Bad Request
+Content-Type: text/html
+Content-Length: 51
+Connection: close
+
+<html><body><h1>400 Bad Request</h1></body></html>

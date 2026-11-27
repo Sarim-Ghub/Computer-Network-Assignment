@@ -1,0 +1,8 @@
+Welcome, user1. Commands: /nick NAME   /who   /quit
+You are now Anna
+user2 joined
+user2 is now Omar
+Users: Omar Anna
+Omar left
+
+[disconnected]

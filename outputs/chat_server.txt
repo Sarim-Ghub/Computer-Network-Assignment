@@ -1,0 +1,7 @@
+Chat server on port 6000 (max 60 clients). Ctrl+C to stop.
+user1 joined (127.0.0.1:40595)
+user1 is now Anna
+user2 joined (127.0.0.1:40598)
+user2 is now Omar
+Omar left
+Anna left

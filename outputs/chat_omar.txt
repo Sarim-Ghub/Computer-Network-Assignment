@@ -1,0 +1,6 @@
+Welcome, user2. Commands: /nick NAME   /who   /quit
+You are now Omar
+Anna: Hello Omar
+Error: that name is in use
+
+[disconnected]

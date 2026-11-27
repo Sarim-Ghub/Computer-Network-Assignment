@@ -1,0 +1,2 @@
+BASELINE (no attack): http_code=200 time_total=0.003474s
+UNDER ATTACK:        http_code=200 time_total=17.846195s

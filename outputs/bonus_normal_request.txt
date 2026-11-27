@@ -1,0 +1,2 @@
+### normal request while server is under attack:
+run_tests.sh: line 73: /usr/bin/time: No such file or directory
