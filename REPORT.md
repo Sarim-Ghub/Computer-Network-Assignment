@@ -13,13 +13,16 @@ output. Save the screenshots under a `screenshots/` folder and list them here.
 
 | # | Program | Command | Screenshot |
 |---|---------|---------|------------|
-| 1 | Daytime server + client | `daytime_server2` / `daytime_client2 127.0.0.1 1313` | `screenshots/daytime.png` |
-| 2 | Echo server + client | `echo_server 5000` / `echo_client 127.0.0.1 5000` | `screenshots/echo.png` |
-| 3 | Web server | `web_server 8080 www` → browser + `curl -i` | `screenshots/web.png` |
-| 4 | Framing | `frame_server 5001` / `frame_client 127.0.0.1 5001 one two three` | `screenshots/frame.png` |
-| 5 | Threaded echo | `thread_server 5000` + 2 clients | `screenshots/thread.png` |
-| 6 | select() echo | `select_server 5000` + 2 clients | `screenshots/select.png` |
-| 7 | Chat system | `chat_server 6000` + 3 clients | `screenshots/chat.png` |
+| 1 | Daytime server + client | `daytime_server2` / `daytime_client2 127.0.0.1 1313` | `screenshots/1_daytime.png` |
+| 2 | Echo server + client | `echo_server 5000` / `echo_client 127.0.0.1 5000` | `screenshots/2_echo.png` |
+| 3 | Framing | `frame_server 5001` / `frame_client 127.0.0.1 5001 one two three` | `screenshots/3_framing.png` |
+| 4 | Web server | `web_server 8080 www` → browser + `curl -i` | `screenshots/4_web.png` |
+| 5 | select() echo | `select_server 5002` + 2 clients | `screenshots/5_select.png` |
+| 6 | Threaded echo | `thread_server 5003` + 2 clients | `screenshots/6_thread.png` |
+| 7 | Chat system | `chat_server 6000` + 2 clients | `screenshots/7_chat.png` |
+| 8 | Bonus (DoS) | `crash_webserver` vs `web_server` | `screenshots/8_bonus.png` |
+
+*Screenshots in the `screenshots/` folder are rendered from the programs' **actual captured output** (the raw text is in `outputs/`). You may also take native terminal screenshots on your own machine if your instructor requires them.*
 
 **Web-server safety checks to screenshot (Section 7.7, Test 3):**
 ```
